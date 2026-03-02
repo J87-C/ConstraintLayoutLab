@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Solicitud Combustible</string>
+    <string name="to_label">To:</string>
+    <string name="email_hint">Enter email</string>
+    <string name="send_button">Button</string>
+    <string name="titulo_formulario">Solicitud de Compra</string>
+    <string name="label_empleado">Empleado:</string>
+    <string name="hint_empleado">Ingrese nombre</string>
+    <string name="label_cantidad">Cantidad (galones):</string>
+    <string name="hint_cantidad">Ej: 20</string>
+    <string name="label_combustible">Tipo de combustible:</string>
+    <string name="btn_registrar">Registrar Solicitud</string>
+</resources>
